@@ -92,6 +92,10 @@ python3 -m http.server 8080
 
 Depois, acesse `http://localhost:8080` no navegador.
 
+As bibliotecas de animação e os ícones já estão incluídos em `vendor/`. Para instalar também as dependências npm do projeto, execute `npm ci`.
+
+As animações ficam ativas independentemente da configuração de movimento do sistema.
+
 ---
 
 ## 📚 Documentação

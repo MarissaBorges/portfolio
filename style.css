@@ -1550,14 +1550,6 @@ html.theme-transitioning * {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .stream-token,
-  .stream-cursor,
-  .chat-inline-link.is-entering {
-    animation: none;
-  }
-}
-
 /* Typing Indicator */
 .typing-indicator {
   display: inline-flex;
@@ -3434,35 +3426,5 @@ body.immersion-active {
 
   .contact-cta-actions > * {
     width: 100%;
-  }
-}
-
-/* =========================================================
-   REDUCED MOTION SUPPORT
-   ========================================================= */
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  .scroll-cue-line {
-    animation: none;
-    opacity: 0.5;
-  }
-  .scroll-cue-arrow {
-    animation: none;
-  }
-  body.immersion-active .phone-mockup {
-    animation: none;
-  }
-  .contact-strip-item,
-  .contact-strip-item::after,
-  .strip-arrow,
-  .strip-id i {
-    transition: none;
-  }
-  .contact-horizon::before,
-  .contact-horizon::after {
-    animation: none;
-    display: none;
   }
 }

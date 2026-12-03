@@ -2,9 +2,8 @@
 gsap.registerPlugin(ScrollTrigger);
 
 document.addEventListener("DOMContentLoaded", () => {
-  const prefersReducedMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)",
-  ).matches;
+  // This portfolio always plays its animations, including when the OS requests reduced motion.
+  const prefersReducedMotion = false;
   const hasFinePointer = window.matchMedia(
     "(hover: hover) and (pointer: fine)",
   ).matches;

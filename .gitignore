@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Installed JavaScript dependencies and local npm cache
+node_modules/
+.npm-cache/
